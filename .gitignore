@@ -1,0 +1,4 @@
+data/*.xls
+outputs/*.csv
+__pycache__/
+.venv/
